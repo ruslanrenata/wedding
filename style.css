@@ -1,0 +1,19 @@
+html{scroll-behavior:smooth}
+body{margin:0;background:#f8f5ef;color:#4d4438;font-family:Montserrat,sans-serif}
+.bg{position:fixed;inset:0;background:radial-gradient(circle at top,#fff8ea,#f3eee5);z-index:-2}
+.hero{height:100svh;display:flex;align-items:center;justify-content:center;padding:20px}
+.card{backdrop-filter:blur(12px);background:rgba(255,255,255,.45);border:1px solid rgba(255,255,255,.7);border-radius:30px;padding:40px;max-width:600px;text-align:center;box-shadow:0 20px 60px rgba(0,0,0,.15);animation:fade 1.5s}
+h1,h2,h3{font-family:"Cormorant Garamond",serif}
+h1{font-size:62px;margin:0}.date{letter-spacing:3px}
+span{color:#b89447}
+a,.btn{display:inline-block;margin-top:18px;padding:14px 28px;border-radius:40px;background:#b89447;color:#fff;text-decoration:none}
+section{padding:70px 20px;max-width:800px;margin:auto;text-align:center}
+.item{background:white;border-radius:18px;padding:18px;margin:16px 0;box-shadow:0 8px 25px rgba(0,0,0,.08);transition:.3s}
+.item:hover{transform:translateY(-4px)}
+.item b{display:block;color:#b89447;font-size:24px}
+.palette{display:flex;justify-content:center;gap:18px}
+.palette div{width:64px;height:64px;border-radius:50%;border:1px solid #ddd}
+#timer{font-size:36px;font-weight:600;color:#b89447}
+footer{text-align:center;padding:60px}
+@keyframes fade{from{opacity:0;transform:translateY(25px)}to{opacity:1;transform:none}}
+@media(max-width:600px){h1{font-size:44px}.card{padding:28px}#timer{font-size:24px}}
